@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> IPL Team Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="bg-slate-50">
+
+    <nav class="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="logo"><span>IPL</span> TEAM</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#squad">Squad</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#stats">Stats</a></li>
+            </ul>
+            <button class="btn-ticket">Tickets</button>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-text">
+            <h1 class="text-6xl font-black italic">ROAR FOR GLORY</h1>
+            <p class="text-xl mt-4 opacity-90">The Official Home of Champions</p>
+        </div>
+    </header>
+
+    <section id="squad" class="py-16 container mx-auto px-6">
+        <h2 class="section-title">The Powerhouse Squad</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="squad-container">
+            <div class="player-card">
+                <img src="https://www.cricbuzz.com/a/img/v1/152x152/i1/c170661/virat-kohli.jpg" alt="Player">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">Virat Kohli</h3>
+                    <p class="text-blue-600 font-bold uppercase text-xs">Captain / Batsman</p>
+                </div>
+            </div>
+            <div class="player-card">
+                <img src="https://www.cricbuzz.com/a/img/v1/152x152/i1/c170677/jasprit-bumrah.jpg" alt="Player">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">MS Dhoni</h3>
+                    <p class="text-blue-600 font-bold uppercase text-xs">WK / Finisher</p>
+                </div>
+            </div>
+            <div class="player-card">
+                <img src="https://www.cricbuzz.com/a/img/v1/152x152/i1/c170685/ms-dhoni.jpg" alt="Player">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold">J. Bumrah</h3>
+                    <p class="text-blue-600 font-bold uppercase text-xs">Lead Bowler</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="py-16 bg-slate-900 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-black mb-8 text-center text-yellow-400">Match Schedule</h2>
+            <div class="schedule-table">
+                <div class="match-row">
+                    <span>April 12</span>
+                    <span class="font-bold text-yellow-400"> RCB vs Mumbai Indians</span>
+                    <span>Wankhede Stadium</span>
+                    <span class="font-mono uppercase">19:30 IST</span>
+                </div>
+                <div class="match-row">
+                    <span>April 15</span>
+                    <span class="font-bold text-yellow-400">Mumbai Indians vs RCB</span>
+                    <span>M. Chinnaswamy</span>
+                    <span class="font-mono uppercase">19:30 IST</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="py-16 container mx-auto px-6">
+        <h2 class="section-title">Team Statistics</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div class="stat-box">
+                <span class="number">12</span>
+                <span class="label">Wins</span>
+            </div>
+            <div class="stat-box">
+                <span class="number">1.42</span>
+                <span class="label">Net RR</span>
+            </div>
+            <div class="stat-box">
+                <span class="number">452</span>
+                <span class="label">Avg Runs</span>
+            </div>
+            <div class="stat-box">
+                <span class="number">84</span>
+                <span class="label">Wickets</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-500 py-8 text-center border-t border-white/5">
+        <p>&copy; 2024 ShadowFox Internship Submission</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
